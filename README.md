@@ -40,4 +40,5 @@ This produces an HTML report. The seed is fixed (`123`) for reproducibility. Rep
 
 - No data leakage: all preprocessing parameters are learned from the training set only.
 - The test set is used only once, for final validation.
-- The test set is small, so intervals are wide. The CV AUC of the RFE model is optimistic because selection used training labels; only the test AUC is unbiased.
+- The test set is small, so intervals are wide.
+- The CV AUC of the RFE model is optimistic because selection used training labels; only the test AUC is unbiased.
