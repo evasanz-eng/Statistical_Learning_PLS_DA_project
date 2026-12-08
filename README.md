@@ -2,7 +2,7 @@
 
 R Markdown project that classifies samples as male or female from metabolite concentrations and identifies the most discriminating metabolites.
 
-**Authors:** Paula Artiz, Eva Calero, Alicia Mañas, Lidia Sánchez, Eva Sanz.
+**Authors:** Paula Artiz, Eva Calero, Alicia Mañas, Lidia Sánchez and Eva Sanz.
 
 ## Data
 
