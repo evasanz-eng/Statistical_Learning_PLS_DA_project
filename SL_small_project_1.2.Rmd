@@ -1,6 +1,6 @@
 ---
 title: "small_project"
-author: "Paula Artiz, Eva Calero, Alicia Mañas, Lidia Sánchez, Eva Sanz"
+author: "Paula Artiz, Eva Calero, Alicia Mañas, Lidia Sánchez and Eva Sanz"
 date: "`r Sys.Date()`"
 output:
   html_document:
